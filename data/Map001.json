@@ -9894,9 +9894,16 @@
                                 "add",
                                 "メッセージ追加",
                                 {
-                                    "text": "\\I[7]「そこは触っちゃだめですっ……♡」"
+                                    "text": "\\I[7]Y-you can't touch there...♡"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "\\I[7]「そこは触っちゃだめですっ……♡」"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -9913,9 +9920,16 @@
                                 "add",
                                 "メッセージ追加",
                                 {
-                                    "text": "痴漢をされて甘い声を漏らしながらうろたえている…。"
+                                    "text": "She's flustered, letting out sweet moans as she gets groped..."
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "痴漢をされて甘い声を漏らしながらうろたえている…。"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -16990,9 +17004,16 @@
                                 "add",
                                 "メッセージ追加",
                                 {
-                                    "text": "\\I[3]\\C[27]「ぬるぬるおっぱいで挟み込んで…\\C[0]"
+                                    "text": "\\I[3]\\C[27]I'll squeeze you between my slippery tits...\\C[0]"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "\\I[3]\\C[27]「ぬるぬるおっぱいで挟み込んで…\\C[0]"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -17009,9 +17030,16 @@
                                 "add",
                                 "メッセージ追加",
                                 {
-                                    "text": "\\I[0]\\C[27]　何度もイカせてあげるわ♡」\\C[0]"
+                                    "text": "\\I[0]\\C[27] and make you cum over and over again♡\\C[0]"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "\\I[0]\\C[27]　何度もイカせてあげるわ♡」\\C[0]"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
