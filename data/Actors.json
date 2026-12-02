@@ -18,10 +18,13 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "主人公",
+        "name": "Senpai",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "主人公"
+        }
     },
     {
         "id": 2,

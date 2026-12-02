@@ -12,12 +12,15 @@
     {
         "id": 2,
         "expanded": true,
-        "name": "ホーム画面",
+        "name": "Home Screen",
         "order": 2,
         "parentId": 0,
         "scrollX": 1081.3333333333333,
         "scrollY": 612,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ホーム画面"
+        }
     },
     {
         "id": 3,

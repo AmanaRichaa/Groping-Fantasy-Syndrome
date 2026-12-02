@@ -92,7 +92,7 @@
                 "skillId": 178
             }
         ],
-        "name": "サラリーマン",
+        "name": "Office Worker",
         "note": "",
         "params": [
             [
@@ -911,7 +911,10 @@
                 329,
                 332
             ]
-        ]
+        ],
+        "_original": {
+            "name": "サラリーマン"
+        }
     },
     {
         "id": 2,

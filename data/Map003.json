@@ -1569,22 +1569,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "　このゲームはフィクションです。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　登場する人物・名称等は全て架空の存在であり、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　実在するものとは関係ありません。"
-                            ]
+                                "This game is a work of fiction. All characters, names, and\nother elements appearing in it are fictitious and bear no\nrelation to any real persons or things."
+                            ],
+                            "_original": "　このゲームはフィクションです。\n　登場する人物・名称等は全て架空の存在であり、\n　実在するものとは関係ありません。"
                         },
                         {
                             "code": 250,
@@ -1613,22 +1600,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "　また、痴漢行為は犯罪です。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　現実では絶対に行わないでください。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　犯罪行為を助長する意図は一切ありません。"
-                            ]
+                                "Also, groping is a crime. Never do it in real life. There is\nabsolutely no intention of encouraging any criminal acts."
+                            ],
+                            "_original": "　また、痴漢行為は犯罪です。\n　現実では絶対に行わないでください。\n　犯罪行為を助長する意図は一切ありません。"
                         },
                         {
                             "code": 250,
@@ -1657,29 +1631,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　このゲームは\\C[1]マウス操作\\C[0]がメインとなります。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　キーボードからは手を離してお楽しみください。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　"
-                            ]
+                                "This game is played mainly with \\C[1]mouse controls\\C[0]. Take your\nhands off the keyboard and enjoy."
+                            ],
+                            "_original": "\n　このゲームは\\C[1]マウス操作\\C[0]がメインとなります。\n　キーボードからは手を離してお楽しみください。"
                         },
                         {
                             "code": 117,

@@ -1,0 +1,158 @@
+# Add character glossary entries here
+
+# Game Characters
+主人公 (Senpai) - Male, Actors.json ID 1 placeholder name. The player-protagonist, an overworked, sleep-deprived office worker. He is never named. He narrates in plain, tired, wry first person, e.g. "...I'm going home early today." He turns deadpan after Remi's antics, e.g. 史上最悪のコンビだ。 → "Worst duo in history." (CE2011-2013). Remi and, in Ending A, Sumire call him Senpai.
+センパイ (Senpai) - Remi's fixed name for the protagonist. She took it from his search history 『クーデレ後輩といちゃラブえっち』 (CE1921). Always use "Senpai", capitalized and used like a name, never "senior" or "upperclassman". Write 『センパイ』 in quotes as 'Senpai'.
+先輩 (Senpai) - Sumire's name for the protagonist in Ending A only (CE2027, CE2028). Use the same English word as Remi's センパイ.
+せんぱい (Senpai) - Shy-persona Sumire's spelling in Ending A (CE2026). Same word; at most add a shy stammer ("S-Senpai").
+Remi (Remi) - Female presentation. The in-game Latin spelling "Remi(レミ)" (CE1921) is the creator's spelling; never "Remy" or "Lemi". She is a self-styled super-intelligent AI from the wish-granting app. She hijacks Senpai's phone and rebuilds herself as a girl who looks like Sumire. She has the same voice actress as Sumire. Kuudere junior: polite, clipped, deadpan statements that switch to teasing, sing-song lewdness with ♡ and stretched vowels ("Se~n~pa~i?"). She tacks a deadpan 、です onto phrases (何はともあれ、です / そんなわけあるかーい、です, CE1931/CE2012). Keep it as a flat tag in English ("Anyway. Is what Remi means.") rather than smoothing it away. She refers to herself as "Remi", not "I" ("Remi will reevaluate Senpai."). The only exceptions are her self-introduction and one EP3 line, 私には分かりますよ. She calls Sumire スミレちゃん (Sumire-chan). Her laugh ふふっ → "Fufu".
+エーアイ (A.I.) - Name tag for the AI voice that runs the opening tuning tutorial (CE1615-1705). Same AI as Remi, but keep the label "A.I." until she names herself.
+機械音声 (Mechanical Voice) - Name tag for the AI before Remi is named (CE1709-1711, CE1860-1864). Flat system speech: "Connection complete.", "Answer:". Uses ワタシ ("I").
+少女の声 (Girl's Voice) - Name tag for the AI's scan announcements in the opening (CE1690).
+女の子の声 (Girl's Voice) - Name tag for the voice coming from Senpai's phone the morning after (CE1921).
+変な歯車 (Weird Gear) - Name tag for Remi while she still looks like a gear icon on his phone (CE1921).
+変な人工知能 (Weird AI) - Name tag for Remi at her self-introduction (CE1921).
+望月スミレ (Sumire Mochizuki) - Female schoolgirl, the groping target. The game gives the reading 望月(もちづき). The secret twist is that the wish-granting app belonged to her and Remi is granting her groping fantasy. Do not hint at this before the ending reveals. The player picks her personality (人格), so her voice depends on the persona. Shy (内気): timid, stammering politeness with ですぅ/ますっ. She says "M-Mr. Groper" for 痴漢さん and euphemisms like お股 ("down there"). Squeals ひゃっ/ひゃうっ → "Hyah!". Example (CE1930): 「ち、痴漢さんに触られるなんて……」 → "B-being touched by a groper..." Serious (真面目): gentle, earnest, guilty. Casual だよ/かな, says あなた ("you"), keeps repeating イケないこと ("it's wrong"). Moans ふぁあ → "Fwaah". Example (CE1931): 「痴漢はイケないことなのに……♡」 → "Groping is wrong, and yet..." Noble (高貴): haughty, tsundere, feminine わよ/かしら/なさい. Calls him あんた (a curt "you") and あの変態 ("that pervert"); scoffs ふん → "Hmph". Example (CE1932): 「もう最悪よ……あんな変態に痴漢されちゃうなんて」 → "This is the worst... groped by a pervert like that."
+内気な女子学生 (Shy Schoolgirl) - Sumire's name tag in the opening before she is named, shy persona.
+真面目な女子学生 (Serious Schoolgirl) - Sumire's name tag in the opening before she is named, serious persona.
+高貴な女子学生 (Noble Schoolgirl) - Sumire's name tag in the opening before she is named, noble persona.
+会社員 (Office Worker) - Male, the crude groper in the opening who is rejected and arrested. Coarse slang with ねぇ/じゃねぇか, leering ♡ asides in thoughts, e.g. "Heheh, look at that ass...".
+女子学生A (Schoolgirl A) - Female, gossips about the wish-granting app rumor in the opening.
+女子学生B (Schoolgirl B) - Female, gossips about the wish-granting app rumor in the opening.
+誠実そうな男性 (Honest-Looking Man) - Male passenger who catches the office worker in the act.
+駅員 (Station Attendant) - Male railway staff who hauls the office worker off.
+エーアイ: (A)
+少女の声: (Girl's Voice:)
+会社員: (Office Worker:)
+女子学生A: (Schoolgirl A:)
+女子学生B: (Schoolgirl B:)
+内気な女子学生: (Shy Schoolgirl:)
+機械音声: (Mechanical Voice:)
+真面目な女子学生: (Serious Schoolgirl:)
+高貴な女子学生: (Noble Schoolgirl:)
+誠実そうな男性: (Honest-Looking Man:)
+駅員: (Station Attendant:)
+女の子の声: (Girl's Voice:)
+変な歯車: (Weird Gear:)
+変な人工知能: (Weird Ai:)
+望月スミレ: (Sumire Mochizuki:)
+観月: (Mizuki:)
+
+# Lore & Terms
+痴漢 (groping / groper) - Core act and person. Use "grope/groping" for the act and "groper" for the person, consistently.
+痴漢さん (Mr. Groper) - Shy Sumire's fixed address for the protagonist.
+痴漢願望 (groping fantasy) - Fixed term, also used in the title (Groping Fantasy Syndrome). In the twist it is Sumire's fantasy, not Senpai's. Never "urge" or "desire" in one place and something else in another.
+願い (wish) - Always "wish". 願いを叶える → "grant a wish".
+願いを叶えるアプリ (Wish-Granting App) - The rumored app that hijacks Senpai's phone.
+願いを叶える権利 (the right to have your wish granted) - The machine voice's fixed announcement line.
+最後の願い (final wish) - Sumire's last wish in Ending A.
+人格 (personality) - Sumire's selectable persona: 内気 (Shy), 真面目 (Serious), 高貴 (Noble). Use the same three words in prompts, labels and UI.
+盗撮アプリ (Voyeur App) - Remi's app for spying on Sumire's room.
+眠気催眠 (Sleep Hypnosis) - Unlockable app.
+発情催眠 (Arousal Hypnosis) - Unlockable app; leads to service mode.
+無限電車 (Endless Train) - Unlockable app.
+視覚阻害 (Vision Block) - Unlockable app.
+エロステ (Ero Status) - Status screen app.
+淫乱度 (Lewdness) - Sumire's level 0-5, shown as 淫乱度Level → "Lewdness Lv.".
+嫌がり度 (Reluctance) - Gauge that drops when the groping is something she dislikes.
+ご奉仕モード (Service Mode) - Sex-service play mode.
+お触りモード (Touch Mode) - Sleep-touching play mode.
+痴漢パート (Groping Part) - The train groping gameplay segment.
+ゆったりモード (Relaxed Mode) - Slow unlock mode.
+サクサクモード (Quick Mode) - Fast unlock mode.
+分身 (clone) - Remi's projected copy of Senpai, used for group groping.
+
+# MapInfos
+ホーム画面 (Home Screen)
+
+# Classes
+サラリーマン (Office Worker)
+
+# ── Base Glossary (auto-appended from glossary_base.txt — do not edit below) ──
+# Honorifics
+さん (san)
+様, さま (sama)
+君, くん (kun)
+ちゃん (chan)
+たん (tan)
+先輩 (senpai)
+せんぱい (senpai)
+先生 (sensei)
+せんせい (sensei)
+にいさん (nii-san)
+兄さん (nii-san)
+兄者 (elder brother)
+お兄ちゃん (onii-san)
+姉さん (nee-san)
+お姉ちゃん (onee-chan)
+ねえさん (nee-san)
+おじさん (old man)
+
+# Terms
+初めから (Start)
+逃げる (Escape)
+大事なもの (Key Items)
+最強装備 (Optimize)
+攻撃力 (Attack)
+回避率 (Evasion)
+敏捷性 (Agility)
+命中率 (Accuracy)
+最大ＨＰ (Max HP)
+経験値 (EXP)
+購入する (Buy)
+魔力攻撃 (M. Attack)
+魔力防御 (M. Defense)
+魔法力 (M. Power)
+%1 の%2を獲得！ (Gained %1 %2)
+持っている数 (Owned)
+ME 音量 (ME Volume)
+
+# Demons/Angels/Monsters
+聖女 (Saintess)
+悪魔 (Demon)
+上級悪魔 (Arch Demon)
+歪魔 (Distorted Demon)
+魔神 (Devil)
+魔人 (Demon)
+睡魔 (Mare)
+淫魔 (Succubus)
+夢魔 (Succubus)
+天使 (Angel)
+大天使 (Archangel)
+権天使 (Principality)
+能天使 (Power)
+力天使 (Virtue)
+主天使 (Dominion)
+智天使 (Cherub)
+飛天魔 (Nephilim)
+堕天使 (Fallen Angel)
+鬼 (Oni)
+妖怪 (Yokai)
+式神 (Shikigami)
+幽霊 (Ghost)
+幽鬼 (Revenant)
+デーモン (Daemon)
+ローパー (Roper)
+人間 (Human)
+人型 (Humanoid)
+獣型 (Beast)
+触手型 (Tentacle)
+軟体型 (Slime)
+虫型 (Insect)
+エルフ (Elf)
+竜 (Dragon)
+吸血鬼 (Vampire)
+ドワーフ (Dwarf)
+
+# Elements
+物理 (Physical)
+吸収 (Absorption)
+火 (Fire)
+氷 (Ice)
+雷 (Thunder)
+水 (Water)
+地 (Earth)
+風 (Wind)
+神聖 (Holy)
+暗黒 (Dark)
+木 (Wood)
