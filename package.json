@@ -1,0 +1,12 @@
+{
+    "name": "rmmz-game",
+    "main": "index.html",
+    "chromium-args": "--force-color-profile=srgb --disable-devtools",
+    "window": {
+        "title": "痴漢願望シンドローム製品版_Ver1.0.0",
+        "width": 1200,
+        "height": 800,
+        "position": "center",
+        "icon": "icon/icon.png"
+    }
+}

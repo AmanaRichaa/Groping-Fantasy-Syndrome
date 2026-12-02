@@ -1,0 +1,32 @@
+[
+    null,
+    {
+        "id": 1,
+        "expanded": true,
+        "name": "MAP001",
+        "order": 1,
+        "parentId": 0,
+        "scrollX": 1092,
+        "scrollY": 652
+    },
+    {
+        "id": 2,
+        "expanded": true,
+        "name": "ホーム画面",
+        "order": 2,
+        "parentId": 0,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 612,
+        "quick": false
+    },
+    {
+        "id": 3,
+        "expanded": false,
+        "name": "OP",
+        "order": 3,
+        "parentId": 0,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 612,
+        "quick": false
+    }
+]
