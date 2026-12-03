@@ -5,14 +5,14 @@
 センパイ (Senpai) - Remi's fixed name for the protagonist. She took it from his search history 『クーデレ後輩といちゃラブえっち』 (CE1921). Always use "Senpai", capitalized and used like a name, never "senior" or "upperclassman". Write 『センパイ』 in quotes as 'Senpai'.
 先輩 (Senpai) - Sumire's name for the protagonist in Ending A only (CE2027, CE2028). Use the same English word as Remi's センパイ.
 せんぱい (Senpai) - Shy-persona Sumire's spelling in Ending A (CE2026). Same word; at most add a shy stammer ("S-Senpai").
-Remi (Remi) - Female presentation. The in-game Latin spelling "Remi(レミ)" (CE1921) is the creator's spelling; never "Remy" or "Lemi". She is a self-styled super-intelligent AI from the wish-granting app. She hijacks Senpai's phone and rebuilds herself as a girl who looks like Sumire. She has the same voice actress as Sumire. Kuudere junior: polite, clipped, deadpan statements that switch to teasing, sing-song lewdness with ♡ and stretched vowels ("Se~n~pa~i?"). She tacks a deadpan 、です onto phrases (何はともあれ、です / そんなわけあるかーい、です, CE1931/CE2012). Keep it as a flat tag in English ("Anyway. Is what Remi means.") rather than smoothing it away. She refers to herself as "Remi", not "I" ("Remi will reevaluate Senpai."). The only exceptions are her self-introduction and one EP3 line, 私には分かりますよ. She calls Sumire スミレちゃん (Sumire-chan). Her laugh ふふっ → "Fufu".
+Remi (Remi) - Female presentation. The in-game Latin spelling "Remi(レミ)" (CE1921) is the creator's spelling; never "Remy" or "Lemi". She is a self-styled super-intelligent AI from the wish-granting app. She hijacks Senpai's phone and rebuilds herself as a girl who looks like Sumire. She has the same voice actress as Sumire. Kuudere junior: polite, clipped, deadpan statements that switch to teasing, sing-song lewdness with ♡ and stretched vowels ("Se~n~pa~i?"). She tacks a deadpan 、です onto phrases (何はともあれ、です / そんなわけあるかーい、です, CE1931/CE2012). Keep it as a flat tag in English ("Anyway. Is what Remi means.") rather than smoothing it away. She refers to herself as "Remi", not "I" ("Remi will reevaluate Senpai."). The only exceptions are the CE1921 lines before her reconstruction (her 私は self-introduction and the gear-form lines before 再構築) and one EP3 line, 私には分かりますよ. She calls Sumire スミレちゃん (Sumire-chan). Her laugh ふふっ → "Fufu".
 エーアイ (A.I.) - Name tag for the AI voice that runs the opening tuning tutorial (CE1615-1705). Same AI as Remi, but keep the label "A.I." until she names herself.
 機械音声 (Mechanical Voice) - Name tag for the AI before Remi is named (CE1709-1711, CE1860-1864). Flat system speech: "Connection complete.", "Answer:". Uses ワタシ ("I").
 少女の声 (Girl's Voice) - Name tag for the AI's scan announcements in the opening (CE1690).
 女の子の声 (Girl's Voice) - Name tag for the voice coming from Senpai's phone the morning after (CE1921).
 変な歯車 (Weird Gear) - Name tag for Remi while she still looks like a gear icon on his phone (CE1921).
 変な人工知能 (Weird AI) - Name tag for Remi at her self-introduction (CE1921).
-望月スミレ (Sumire Mochizuki) - Female schoolgirl, the groping target. The game gives the reading 望月(もちづき). The secret twist is that the wish-granting app belonged to her and Remi is granting her groping fantasy. Do not hint at this before the ending reveals. The player picks her personality (人格), so her voice depends on the persona. Shy (内気): timid, stammering politeness with ですぅ/ますっ. She says "M-Mr. Groper" for 痴漢さん and euphemisms like お股 ("down there"). Squeals ひゃっ/ひゃうっ → "Hyah!". Example (CE1930): 「ち、痴漢さんに触られるなんて……」 → "B-being touched by a groper..." Serious (真面目): gentle, earnest, guilty. Casual だよ/かな, says あなた ("you"), keeps repeating イケないこと ("it's wrong"). Moans ふぁあ → "Fwaah". Example (CE1931): 「痴漢はイケないことなのに……♡」 → "Groping is wrong, and yet..." Noble (高貴): haughty, tsundere, feminine わよ/かしら/なさい. Calls him あんた (a curt "you") and あの変態 ("that pervert"); scoffs ふん → "Hmph". Example (CE1932): 「もう最悪よ……あんな変態に痴漢されちゃうなんて」 → "This is the worst... groped by a pervert like that."
+望月スミレ (Sumire Mochizuki) - Female schoolgirl, the groping target. The game gives the reading 望月(もちづき). The secret twist is that the wish-granting app belonged to her and Remi is granting her groping fantasy. Do not hint at this before the ending reveals. The player picks her personality (人格), so her voice depends on the persona. Shy (内気): timid, stammering politeness with ですぅ/ますっ. She says "M-Mr. Groper" for 痴漢さん and euphemisms like お股 ("down there"). Squeals ひゃっ/ひゃうっ → "Hyah!". Example (CE1930): 「ち、痴漢さんに触られるなんて……」 → "B-being touched by Mr. Groper..." Serious (真面目): gentle, earnest, guilty. Casual だよ/かな, says あなた ("you"), keeps repeating イケないこと ("it's wrong"). Moans ふぁあ → "Fwaah". Example (CE1931): 「痴漢はイケないことなのに……♡」 → "Groping is wrong, and yet..." Noble (高貴): haughty, tsundere, feminine わよ/かしら/なさい. Calls him あんた (a curt "you") and あの変態 ("that pervert"); scoffs ふん → "Hmph". Example (CE1932): 「もう最悪よ……あんな変態に痴漢されちゃうなんて」 → "This is the worst... groped by a pervert like that."
 内気な女子学生 (Shy Schoolgirl) - Sumire's name tag in the opening before she is named, shy persona.
 真面目な女子学生 (Serious Schoolgirl) - Sumire's name tag in the opening before she is named, serious persona.
 高貴な女子学生 (Noble Schoolgirl) - Sumire's name tag in the opening before she is named, noble persona.
@@ -21,7 +21,7 @@ Remi (Remi) - Female presentation. The in-game Latin spelling "Remi(レミ)" (CE
 女子学生B (Schoolgirl B) - Female, gossips about the wish-granting app rumor in the opening.
 誠実そうな男性 (Honest-Looking Man) - Male passenger who catches the office worker in the act.
 駅員 (Station Attendant) - Male railway staff who hauls the office worker off.
-エーアイ: (A)
+エーアイ: (A.I.:)
 少女の声: (Girl's Voice:)
 会社員: (Office Worker:)
 女子学生A: (Schoolgirl A:)
@@ -34,13 +34,16 @@ Remi (Remi) - Female presentation. The in-game Latin spelling "Remi(レミ)" (CE
 駅員: (Station Attendant:)
 女の子の声: (Girl's Voice:)
 変な歯車: (Weird Gear:)
-変な人工知能: (Weird Ai:)
+変な人工知能: (Weird AI:)
 望月スミレ: (Sumire Mochizuki:)
 観月: (Mizuki:)
+観月 (Mizuki) - Editorial surname reading (みづき), unconfirmed. Plain nameplate on the unreachable developer test map Map001 EV003 only. Not Sumire and not a story character.
 
 # Lore & Terms
 痴漢 (groping / groper) - Core act and person. Use "grope/groping" for the act and "groper" for the person, consistently.
-痴漢さん (Mr. Groper) - Shy Sumire's fixed address for the protagonist.
+痴漢さん (Mr. Groper) - Shy Sumire's fixed address for the protagonist. Always "Mr. Groper", never "a groper". In Ending A she swaps it for せんぱい (Senpai).
+超能力 (psychic power) - Remi's claimed power in EP3, as opposed to 演算 (calculation).
+デイリー (Daily) - Daily reward missions. デイリーNを達成しました → "Daily N complete!".
 痴漢願望 (groping fantasy) - Fixed term, also used in the title (Groping Fantasy Syndrome). In the twist it is Sumire's fantasy, not Senpai's. Never "urge" or "desire" in one place and something else in another.
 願い (wish) - Always "wish". 願いを叶える → "grant a wish".
 願いを叶えるアプリ (Wish-Granting App) - The rumored app that hijacks Senpai's phone.
