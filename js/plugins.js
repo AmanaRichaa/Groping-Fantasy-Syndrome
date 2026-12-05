@@ -380,4 +380,22 @@ var $plugins = [{
   "status": true,
   "description": "Translation update warning",
   "parameters": {}
+}, {
+  "name": "TL_DisplayFix",
+  "status": true,
+  "description": "Post-translation display fixes (log/message wrapping, label and text-picture fitting)",
+  "parameters": {
+    "LogWrap": "true",
+    "LogRightMargin": "6",
+    "MessageWrap": "true",
+    "MessageNewlineMode": "sentence",
+    "LabelFit": "true",
+    "MaxCompression": "0.75",
+    "MinFontScale": "0.60",
+    "DTextFit": "true",
+    "DTextGap": "6",
+    "EllipsisAsDots": "true",
+    "SymbolFallbackFont": "",
+    "Debug": "false"
+  }
 }];
