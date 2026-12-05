@@ -3,5 +3,5 @@
 forge=gitlab
 host=gitgud.io
 username=lynxwall
-repo=YOUR_PATCH_REPO
+repo=groping-fantasy-syndrome
 branch=main
